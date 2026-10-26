@@ -92,6 +92,8 @@
         "editorGutter.addedBackground": "#81C784",
         "editorGutter.deletedBackground": "#E57373",
         "minimap.background": "#00000000",
-        "scrollbar.shadow": "#00000000"
+        "scrollbar.shadow": "#00000000",
+        "tab.activeBackground": "#0b2942",
+        "tab.activeForeground": "#d2dee7"
     }
 }
