@@ -1,0 +1,1 @@
+qpdf --password='passphrase' --decrypt "input.pdf" "output.pdf"
